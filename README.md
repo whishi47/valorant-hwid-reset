@@ -38,7 +38,29 @@
 - 🔄 **重启提醒** - 自动检测需要重启的操作
 - 📝 **实时日志** - 显示操作进度和结果
 
-## 🚀 使用方法
+## � 下载安装
+
+### 下载地址
+
+| 平台 | 下载链接 | 说明 |
+|------|----------|------|
+| **GitHub** | [github.com/whishi47/valorant-hwid-reset](https://github.com/whishi47/valorant-hwid-reset/releases) | 国际下载 |
+| **Gitee** | [gitee.com/qiu-gaohua/fearless-contract-machine-code](https://gitee.com/qiu-gaohua/fearless-contract-machine-code/releases) | 国内加速 |
+
+### 快速安装
+
+1. **下载安装包**：从上方链接下载 `Valorant-HWID-Reset-Setup.exe`
+2. **双击运行**：以管理员身份运行安装程序
+3. **按提示完成安装**：选择安装路径，创建快捷方式
+4. **启动程序**：从开始菜单或桌面快捷方式启动
+
+### 系统要求
+
+- **操作系统**：Windows 10 / Windows 11
+- **权限**：管理员权限（必需）
+- **空间**：至少 100 MB 可用空间
+
+## �🚀 使用方法
 
 ### ⚠️ 前置要求
 

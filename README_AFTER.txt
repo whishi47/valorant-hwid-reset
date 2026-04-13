@@ -4,6 +4,10 @@
 
 ✅ 安装已成功完成！
 
+📦 项目地址：
+  • GitHub: https://github.com/whishi47/valorant-hwid-reset
+  • Gitee: https://gitee.com/qiu-gaohua/fearless-contract-machine-code
+
 ═══════════════════════════════════════════════════════════════════════════════
                           开始使用
 ═══════════════════════════════════════════════════════════════════════════════

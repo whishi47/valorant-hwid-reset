@@ -2,6 +2,10 @@
                       Valorant HWID 重置工具 - 安装前必读
 ═══════════════════════════════════════════════════════════════════════════════
 
+📥 下载地址：
+  • GitHub: https://github.com/whishi47/valorant-hwid-reset/releases
+  • Gitee (国内): https://gitee.com/qiu-gaohua/fearless-contract-machine-code/releases
+
 ⚠️ 警告：本工具属于高风险系统工具
 
 本软件会修改您的系统硬件标识（HWID），包括但不限于：
